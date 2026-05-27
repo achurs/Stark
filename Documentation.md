@@ -27,3 +27,10 @@
 
 
 # Phase 2
+## File Creations and Modifications
+- main.py(Created)
+- requirements.txt(Created)
+- docker-compose(Modified)
+
+## Commands Ran
+- docker compose up -d
