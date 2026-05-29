@@ -31,6 +31,7 @@
 - main.py(Created)
 - requirements.txt(Created)
 - docker-compose(Modified)
-
+- init_db.py
 ## Commands Ran
 - docker compose up -d
+- docker exec -it stark_backend python backend/init_db.py --> initializes the database
